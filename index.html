@@ -1,0 +1,1635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gravity Gaming Cafe | Aligarh's Premium Gaming & Culinary Hub</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Experience premium gaming, esports tournaments, delicious food, specialty coffee, pool tables, and an unforgettable vibe under one roof at Gravity Gaming Cafe, Aligarh.">
+    <meta name="keywords" content="gaming cafe aligarh, esports lounge, pool snooker aligarh, gravity cafe, best cafe in aligarh, gaming lounge, gravity gaming cafe">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Premium Loading Screen -->
+    <div id="loader" class="loader-container">
+        <div class="loader-content">
+            <div class="loader-logo-wrapper">
+                <img src="assets/logo.png" alt="Gravity Gaming Cafe Logo" class="loader-logo">
+                <div class="loader-ring"></div>
+                <div class="loader-ring-inner"></div>
+            </div>
+            <h2 class="loader-title">GRAVITY</h2>
+            <p class="loader-subtitle">PLAY • CHILL • REPEAT</p>
+            <div class="loader-bar-container">
+                <div id="loader-progress-bar" class="loader-bar"></div>
+            </div>
+            <div class="loader-percentage"><span id="loader-percent">0</span>%</div>
+        </div>
+    </div>
+
+    <!-- Floating RGB Background Pattern -->
+    <div class="rgb-grid-bg"></div>
+    <div class="glow-orb orb-cyan"></div>
+    <div class="glow-orb orb-purple"></div>
+    <div class="glow-orb orb-gold"></div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo-link">
+                <div class="logo-brand">
+                    <img src="assets/logo.png" alt="Gravity Logo" class="nav-logo">
+                    <div class="brand-text">
+                        <span class="brand-title">GRAVITY</span>
+                        <span class="brand-subtitle">GAMING CAFE</span>
+                    </div>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#game-library" class="nav-link">Games</a></li>
+                    <li><a href="#pool-lounge" class="nav-link">Billiards</a></li>
+                    <li><a href="#digital-menu" class="nav-link">Menu</a></li>
+                    <li><a href="#booking" class="nav-link">Book Now</a></li>
+                    <li><a href="#leaderboard" class="nav-link">Arena</a></li>
+                    <li><a href="#events" class="nav-link">Events</a></li>
+                    <li><a href="#contact" class="nav-link">Find Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#booking" class="btn btn-primary btn-nav-reserve">
+                    <span class="btn-text">Reserve Station</span>
+                    <i class="fa-solid fa-gamepad"></i>
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Full Screen Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-grid-pattern"></div>
+        <div class="hero-content-container">
+            <div class="hero-badge">
+                <i class="fa-solid fa-crown gold-glow-text"></i>
+                <span>ALIGARH'S PREMIER ULTIMATE SOCIAL LOUNGE</span>
+            </div>
+            
+            <h1 class="hero-title">
+                <span class="hero-title-line line-play">PLAY.</span>
+                <span class="hero-title-line line-chill">CHILL.</span>
+                <span class="hero-title-line line-repeat">REPEAT.</span>
+            </h1>
+            
+            <p class="hero-subtitle">
+                Step into a world-class arena. Premium high-end gaming, elite pool tables, gourmet dining, and artisanal specialty coffee converge for the ultimate youth community hangout.
+            </p>
+            
+            <div class="hero-btn-group">
+                <a href="#digital-menu" class="btn btn-secondary btn-glow">
+                    <span class="btn-text">Explore Menu</span>
+                    <i class="fa-solid fa-utensils"></i>
+                </a>
+                <a href="#booking" class="btn btn-primary btn-glow-rgb">
+                    <span class="btn-text">Reserve Your Spot</span>
+                    <i class="fa-solid fa-calendar-check"></i>
+                </a>
+                <a href="https://wa.me/919634549428?text=Hi%20Gravity%20Gaming%20Cafe,%20I'd%20like%20to%20know%20more%20about%20booking%20and%20menu." target="_blank" class="btn btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>WhatsApp Us</span>
+                </a>
+            </div>
+
+            <!-- Quick Features Banner -->
+            <div class="hero-features-banner">
+                <div class="feature-tag">
+                    <i class="fa-solid fa-gamepad cyan-glow-text"></i>
+                    <span>RTX 40-Series PC Zone</span>
+                </div>
+                <div class="feature-tag">
+                    <i class="fa-solid fa-circle purple-glow-text"></i>
+                    <span>Championship Pool Tables</span>
+                </div>
+                <div class="feature-tag">
+                    <i class="fa-solid fa-mug-hot gold-glow-text"></i>
+                    <span>Artisanal Coffee & Burgers</span>
+                </div>
+                <div class="feature-tag">
+                    <i class="fa-solid fa-trophy cyan-glow-text"></i>
+                    <span>Esports Tournaments</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <a href="#experience" class="scroll-down-indicator" aria-label="Scroll to next section">
+            <span class="mouse-icon">
+                <span class="mouse-wheel"></span>
+            </span>
+            <span class="scroll-label">Explore Gravity</span>
+            <i class="fa-solid fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tagline">THE GRAVITY EXPERIENCE</span>
+                <h2 class="section-title">CHOOSE YOUR VICTORY</h2>
+                <div class="section-divider"></div>
+                <p class="section-desc">We've engineered the perfect hybrid ecosystem. Dive into high-performance gaming, premium billiards, or chill with incredible food.</p>
+            </div>
+
+            <div class="experience-grid">
+                <!-- Card 1: Gaming Zone -->
+                <div class="experience-card glow-card-cyan">
+                    <div class="card-bg-gradient"></div>
+                    <div class="card-glow-outline"></div>
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-gamepad"></i>
+                        </div>
+                        <h3 class="card-title">Gaming Zone</h3>
+                        <p class="card-text">Battle on ultra-spec rigs powered by NVIDIA GeForce RTX GPUs, high refresh rate e-sports monitors, and mechanical gears.</p>
+                        <ul class="card-features">
+                            <li><i class="fa-solid fa-circle-check"></i> GeForce RTX Graphics</li>
+                            <li><i class="fa-solid fa-circle-check"></i> 240Hz Gaming Monitors</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Playstation 5 & 4K Displays</li>
+                        </ul>
+                        <a href="#game-library" class="card-link">View Game Library <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Pool & Snooker -->
+                <div class="experience-card glow-card-purple">
+                    <div class="card-bg-gradient"></div>
+                    <div class="card-glow-outline"></div>
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-circle"></i>
+                        </div>
+                        <h3 class="card-title">Pool & Snooker</h3>
+                        <p class="card-text">Line up your shots on professional-grade billiards and pool tables in a relaxed, beautifully-lit lounge atmosphere.</p>
+                        <ul class="card-features">
+                            <li><i class="fa-solid fa-circle-check"></i> Premium Imported Felts</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Professional Cue Sticks</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Cozy Lounge Seating</li>
+                        </ul>
+                        <a href="#pool-lounge" class="card-link">See Tables & Pricing <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Cafe & Coffee -->
+                <div class="experience-card glow-card-gold">
+                    <div class="card-bg-gradient"></div>
+                    <div class="card-glow-outline"></div>
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-mug-hot"></i>
+                        </div>
+                        <h3 class="card-title">Specialty Coffee</h3>
+                        <p class="card-text">Sip premium blends and gourmet cold coffees roasted to perfection, prepared by baristas who know their grind.</p>
+                        <ul class="card-features">
+                            <li><i class="fa-solid fa-circle-check"></i> 100% Arabica Beans</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Rich Hazelnut Cold Coffee</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Refreshing Mint Mojitos</li>
+                        </ul>
+                        <a href="#digital-menu" class="card-link">Check Drinks <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 4: Food & Snacks -->
+                <div class="experience-card glow-card-gold">
+                    <div class="card-bg-gradient"></div>
+                    <div class="card-glow-outline"></div>
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-burger"></i>
+                        </div>
+                        <h3 class="card-title">Food & Snacks</h3>
+                        <p class="card-text">Fuel your grind with gourmet burgers, artisan pizzas, sizzling momos, and perfect crispy appetizers.</p>
+                        <ul class="card-features">
+                            <li><i class="fa-solid fa-circle-check"></i> Gravity Special Pizza</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Crispy Momos & Fries</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Authentic Indian Mains</li>
+                        </ul>
+                        <a href="#digital-menu" class="card-link">View Food Menu <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 5: Group Hangouts -->
+                <div class="experience-card glow-card-cyan">
+                    <div class="card-bg-gradient"></div>
+                    <div class="card-glow-outline"></div>
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <h3 class="card-title">Group Hangouts</h3>
+                        <p class="card-text">The absolute social destination in Aligarh. Huge multi-couch lounges, giant screens, and welcoming vibes for groups.</p>
+                        <ul class="card-features">
+                            <li><i class="fa-solid fa-circle-check"></i> VIP Group Rooms</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Co-working Friendly</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Board Games Available</li>
+                        </ul>
+                        <a href="#events" class="card-link">Explore Private Events <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 6: Instagram Worthy -->
+                <div class="experience-card glow-card-purple">
+                    <div class="card-bg-gradient"></div>
+                    <div class="card-glow-outline"></div>
+                    <div class="card-content">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-camera-retro"></i>
+                        </div>
+                        <h3 class="card-title">Neon Vibe Ambience</h3>
+                        <p class="card-text">Every corner is designed to turn heads. Futuristic neon corridors, retro graphics, and stunning light fixtures.</p>
+                        <ul class="card-features">
+                            <li><i class="fa-solid fa-circle-check"></i> RGB Neon Walls</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Aesthetic Backdrops</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Picture-Perfect Plates</li>
+                        </ul>
+                        <a href="#photo-gallery" class="card-link">See Visual Gallery <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Game Library Section -->
+    <section class="game-library" id="game-library">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tagline">ULTIMATE ARENA</span>
+                <h2 class="section-title">THE GAME VAULT</h2>
+                <div class="section-divider"></div>
+                <p class="section-desc">From highly competitive FPS shooters to immersive console story modes. Filter and find your next game challenge.</p>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="library-filters">
+                <button class="filter-btn active" data-filter="all">All Games</button>
+                <button class="filter-btn" data-filter="pc">PC Gaming</button>
+                <button class="filter-btn" data-filter="console">Consoles</button>
+                <button class="filter-btn" data-filter="multiplayer">Multiplayer</button>
+                <button class="filter-btn" data-filter="competitive">Competitive</button>
+                <button class="filter-btn" data-filter="casual">Casual</button>
+            </div>
+
+            <!-- Games Grid -->
+            <div class="games-grid" id="games-grid">
+                <!-- Game 1: Valorant -->
+                <div class="game-card" data-categories="pc multiplayer competitive">
+                    <div class="game-img-wrapper">
+                        <div class="game-glow-overlay cyan-glow"></div>
+                        <div class="game-badge">HOT</div>
+                        <div class="game-img-placeholder" style="background-image: linear-gradient(135deg, #ff4655, #111);">
+                            <span class="game-title-text">VALORANT</span>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-genre">FPS • Tactical Shooter</span>
+                        <h4 class="game-name">Valorant</h4>
+                        <p class="game-desc">Compete in 5v5 tactical rounds. Dominate with gunplay and agent abilities.</p>
+                        <div class="game-specs">
+                            <span><i class="fa-solid fa-desktop"></i> PC Zone</span>
+                            <span><i class="fa-solid fa-gauge-high"></i> 240Hz Ready</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 2: FIFA 24 (FC 24) -->
+                <div class="game-card" data-categories="console multiplayer casual">
+                    <div class="game-img-wrapper">
+                        <div class="game-glow-overlay purple-glow"></div>
+                        <div class="game-badge">POPULAR</div>
+                        <div class="game-img-placeholder" style="background-image: linear-gradient(135deg, #02e08a, #051614);">
+                            <span class="game-title-text">FC 24</span>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-genre">Sports • Soccer</span>
+                        <h4 class="game-name">EA Sports FC 24</h4>
+                        <p class="game-desc">Experience the most true-to-football gaming experience on PS5 dual controllers.</p>
+                        <div class="game-specs">
+                            <span><i class="fa-solid fa-gamepad"></i> PS5 Zone</span>
+                            <span><i class="fa-solid fa-users"></i> 1v1 / 2v2</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 3: Counter-Strike 2 -->
+                <div class="game-card" data-categories="pc multiplayer competitive">
+                    <div class="game-img-wrapper">
+                        <div class="game-glow-overlay cyan-glow"></div>
+                        <div class="game-badge">TOURNAMENT</div>
+                        <div class="game-img-placeholder" style="background-image: linear-gradient(135deg, #de9b35, #182236);">
+                            <span class="game-title-text">CS 2</span>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-genre">FPS • Tactical</span>
+                        <h4 class="game-name">Counter-Strike 2</h4>
+                        <p class="game-desc">The next era of tactical shooter. The peak competitive game for teams.</p>
+                        <div class="game-specs">
+                            <span><i class="fa-solid fa-desktop"></i> PC Zone</span>
+                            <span><i class="fa-solid fa-mouse"></i> Low Latency</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 4: Tekken 8 -->
+                <div class="game-card" data-categories="console multiplayer competitive">
+                    <div class="game-img-wrapper">
+                        <div class="game-glow-overlay purple-glow"></div>
+                        <div class="game-badge">NEW</div>
+                        <div class="game-img-placeholder" style="background-image: linear-gradient(135deg, #8b0000, #111);">
+                            <span class="game-title-text">TEKKEN 8</span>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-genre">Fighter • 3D</span>
+                        <h4 class="game-name">Tekken 8</h4>
+                        <p class="game-desc">Fist meets fate. Intense combos and spectacular graphics on high refresh rate displays.</p>
+                        <div class="game-specs">
+                            <span><i class="fa-solid fa-gamepad"></i> PS5/Console</span>
+                            <span><i class="fa-solid fa-users"></i> 1v1 Local</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 5: Grand Theft Auto V -->
+                <div class="game-card" data-categories="pc console casual">
+                    <div class="game-img-wrapper">
+                        <div class="game-glow-overlay gold-glow"></div>
+                        <div class="game-img-placeholder" style="background-image: linear-gradient(135deg, #234d20, #000);">
+                            <span class="game-title-text">GTA V</span>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-genre">Action • Open World</span>
+                        <h4 class="game-name">GTA V / Roleplay</h4>
+                        <p class="game-desc">Explore Los Santos or join local community GTA V Roleplay servers with active players.</p>
+                        <div class="game-specs">
+                            <span><i class="fa-solid fa-desktop"></i> PC & PS5</span>
+                            <span><i class="fa-solid fa-headset"></i> Mic Ready</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 6: Forza Horizon 5 -->
+                <div class="game-card" data-categories="pc console casual">
+                    <div class="game-img-wrapper">
+                        <div class="game-glow-overlay cyan-glow"></div>
+                        <div class="game-img-placeholder" style="background-image: linear-gradient(135deg, #ea0089, #23013b);">
+                            <span class="game-title-text">FORZA 5</span>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-genre">Racing • Open World</span>
+                        <h4 class="game-name">Forza Horizon 5</h4>
+                        <p class="game-desc">Drive hundreds of the world's greatest cars across vibrant Mexican landscapes with controller support.</p>
+                        <div class="game-specs">
+                            <span><i class="fa-solid fa-gamepad"></i> PC & Xbox</span>
+                            <span><i class="fa-solid fa-car"></i> Wheel Support</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 7: Call of Duty: Warzone -->
+                <div class="game-card" data-categories="pc console multiplayer competitive">
+                    <div class="game-img-wrapper">
+                        <div class="game-glow-overlay purple-glow"></div>
+                        <div class="game-img-placeholder" style="background-image: linear-gradient(135deg, #444, #111);">
+                            <span class="game-title-text">WARZONE</span>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-genre">Battle Royale • FPS</span>
+                        <h4 class="game-name">COD: Warzone</h4>
+                        <p class="game-desc">Drop in, armor up, loot for rewards, and battle your way to the top squad standing.</p>
+                        <div class="game-specs">
+                            <span><i class="fa-solid fa-desktop"></i> PC & Console</span>
+                            <span><i class="fa-solid fa-users"></i> Squads</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game 8: Minecraft -->
+                <div class="game-card" data-categories="pc casual multiplayer">
+                    <div class="game-img-wrapper">
+                        <div class="game-glow-overlay gold-glow"></div>
+                        <div class="game-img-placeholder" style="background-image: linear-gradient(135deg, #5b8731, #2f1b0c);">
+                            <span class="game-title-text">MINECRAFT</span>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-genre">Sandbox • Survival</span>
+                        <h4 class="game-name">Minecraft Java/Win10</h4>
+                        <p class="game-desc">Build, mine, explore, and design with your friends on local custom multiplayer servers.</p>
+                        <div class="game-specs">
+                            <span><i class="fa-solid fa-desktop"></i> PC Zone</span>
+                            <span><i class="fa-solid fa-compass"></i> Casual Fun</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pool & Snooker Section -->
+    <section class="pool-lounge" id="pool-lounge">
+        <div class="pool-bg-graphic"></div>
+        <div class="container">
+            <div class="pool-grid">
+                <div class="pool-showcase">
+                    <div class="pool-image-container glass-panel">
+                        <img src="assets/pool_bg.png" alt="Premium Snooker Table" class="pool-showcase-img">
+                        <div class="pool-image-glow"></div>
+                    </div>
+                </div>
+                
+                <div class="pool-details">
+                    <div class="pool-badge">
+                        <i class="fa-solid fa-circle purple-glow-text"></i>
+                        <span>CHAMPIONSHIP LOUNGE</span>
+                    </div>
+                    <h2 class="pool-title">THE SNOOKER & POOL CLUB</h2>
+                    <div class="section-divider align-left"></div>
+                    <p class="pool-desc">
+                        Chalk your cues and challenge your squad. We host international-standard 8-ball and snooker tables lined with premium high-speed imports. Perfect lighting, high-quality cue sticks, and comfortable lounge seating for observers make this Aligarh's premium pocket destination.
+                    </p>
+
+                    <div class="pool-features-grid">
+                        <div class="pool-feat-item">
+                            <span class="pool-feat-icon"><i class="fa-solid fa-circle-check"></i></span>
+                            <div>
+                                <h5>Imported Felt</h5>
+                                <p>Tournament-level cloth for ultra-smooth ball roll and deflection accuracy.</p>
+                            </div>
+                        </div>
+                        <div class="pool-feat-item">
+                            <span class="pool-feat-icon"><i class="fa-solid fa-circle-check"></i></span>
+                            <div>
+                                <h5>Balanced Cues</h5>
+                                <p>Variety of cue weights from 18oz to 21oz for player preference.</p>
+                            </div>
+                        </div>
+                        <div class="pool-feat-item">
+                            <span class="pool-feat-icon"><i class="fa-solid fa-circle-check"></i></span>
+                            <div>
+                                <h5>Acoustic Vibe</h5>
+                                <p>Sleek dark design and custom lighting fixtures for high visibility shots.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pool-pricing-card glass-panel">
+                        <div class="pool-price-info">
+                            <div class="table-type">Premium 8-Ball Pool Table</div>
+                            <div class="price-tag">₹150 <span class="price-period">/ hour</span></div>
+                        </div>
+                        <div class="pool-price-info">
+                            <div class="table-type">Championship Snooker Table</div>
+                            <div class="price-tag">₹200 <span class="price-period">/ hour</span></div>
+                        </div>
+                        <div class="pool-action-buttons">
+                            <a href="#booking" class="btn btn-primary btn-glow-purple">
+                                <span>Reserve Billiards Slot</span>
+                                <i class="fa-solid fa-circle"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Menu Section -->
+    <section class="digital-menu" id="digital-menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tagline">GRAVITY KITCHEN</span>
+                <h2 class="section-title">DIGITAL MENU</h2>
+                <div class="section-divider"></div>
+                <p class="section-desc">Gourmet eats and rich beverages to fuel your gaming. Freshly prepared, served hot directly to your station or table.</p>
+            </div>
+
+            <!-- Menu Category Tabs -->
+            <div class="menu-tabs" id="menu-tabs">
+                <button class="menu-tab-btn active" data-menu="combos">Best Seller Combos</button>
+                <button class="menu-tab-btn" data-menu="momos">Momos</button>
+                <button class="menu-tab-btn" data-menu="chinese">Chinese Delights</button>
+                <button class="menu-tab-btn" data-menu="indian">Indian Main Course</button>
+                <button class="menu-tab-btn" data-menu="snacks">Snacks & Fries</button>
+                <button class="menu-tab-btn" data-menu="drinks">Specialty Drinks</button>
+            </div>
+
+            <!-- Menu Grid Container -->
+            <div class="menu-grid" id="menu-grid">
+                
+                <!-- ====== CATEGORY: COMBOS ====== -->
+                <!-- Item: Combo 1 -->
+                <div class="menu-card" data-menu-category="combos">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Paneer Momos + Cold Coffee</h4>
+                            <span class="menu-item-price">₹229</span>
+                        </div>
+                        <p class="menu-item-desc">8 Pcs delicious steamed/fried Paneer Momos served with 250ml creamy, premium brewed cold coffee.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-bestseller"><i class="fa-solid fa-fire"></i> BESTSELLER</span>
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Combo 2 -->
+                <div class="menu-card" data-menu-category="combos">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Paneer Momos + Mojito</h4>
+                            <span class="menu-item-price">₹229</span>
+                        </div>
+                        <p class="menu-item-desc">8 Pcs Paneer Momos accompanied by 250ml refreshing, minty lime virgin mojito.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Combo 3 -->
+                <div class="menu-card" data-menu-category="combos">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Honey Chilli Potato + Mojito</h4>
+                            <span class="menu-item-price">₹249</span>
+                        </div>
+                        <p class="menu-item-desc">Crispy sweet-and-spicy honey chilli potato strips served with a chilled 250ml virgin mojito.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-bestseller"><i class="fa-solid fa-fire"></i> SELLING FAST</span>
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Combo 4 -->
+                <div class="menu-card" data-menu-category="combos">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Cheese Momos + Mojito</h4>
+                            <span class="menu-item-price">₹249</span>
+                        </div>
+                        <p class="menu-item-desc">8 Pcs rich molten Cheese Momos with a crisp, cool 250ml virgin mojito.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Combo 5 -->
+                <div class="menu-card" data-menu-category="combos">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Veg Manchurian + Noodles</h4>
+                            <span class="menu-item-price">₹219</span>
+                        </div>
+                        <p class="menu-item-desc">Delicious soft dry/gravy Manchurian balls combined with authentic stir-fried hakka noodles.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Combo 6 -->
+                <div class="menu-card" data-menu-category="combos">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Chilli Paneer + Noodles</h4>
+                            <span class="menu-item-price">₹229</span>
+                        </div>
+                        <p class="menu-item-desc">Diced paneer stir-fried with hot bell peppers and green chillies, served alongside steaming noodles.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ====== CATEGORY: MOMOS ====== -->
+                <!-- Item: Momos 1 -->
+                <div class="menu-card" data-menu-category="momos">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Steamed / Fried Veg Momos</h4>
+                            <span class="menu-item-price">₹70 / ₹80</span>
+                        </div>
+                        <p class="menu-item-desc">10 Pcs classic wheat flour pockets filled with finely minced mixed fresh garden vegetables.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Momos 2 -->
+                <div class="menu-card" data-menu-category="momos">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Steamed / Fried Paneer Momos</h4>
+                            <span class="menu-item-price">₹90 / ₹100</span>
+                        </div>
+                        <p class="menu-item-desc">10 Pcs soft dumplings stuffed with premium seasoned paneer cubes and mild spices.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Momos 3 -->
+                <div class="menu-card" data-menu-category="momos">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Kurkure Momos (Veg / Paneer / Cheese)</h4>
+                            <span class="menu-item-price">₹120 / ₹140 / ₹150</span>
+                        </div>
+                        <p class="menu-item-desc">Ultra-crunchy outer layer breaded with savory spices, enclosing tasty fillings inside.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-bestseller"><i class="fa-solid fa-star"></i> NEW FAVOURITE</span>
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Momos 4 -->
+                <div class="menu-card" data-menu-category="momos">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Gravy Momos (Veg / Paneer / Cheese)</h4>
+                            <span class="menu-item-price">₹110 / ₹130 / ₹140</span>
+                        </div>
+                        <p class="menu-item-desc">Freshly steamed momos tossed in our signature hot garlic & creamy cheese house gravies.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- ====== CATEGORY: CHINESE ====== -->
+                <!-- Item: Chinese 1 -->
+                <div class="menu-card" data-menu-category="chinese">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Chilli Paneer</h4>
+                            <span class="menu-item-price">₹160</span>
+                        </div>
+                        <p class="menu-item-desc">Fried cottage cheese cubes tossed in spicy soy sauce, ginger, green chillies, and bell peppers.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                            <span class="menu-tag tag-spicy"><i class="fa-solid fa-pepper-hot"></i> SPICY</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Chinese 2 -->
+                <div class="menu-card" data-menu-category="chinese">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Honey Chilli Potato</h4>
+                            <span class="menu-item-price">₹120</span>
+                        </div>
+                        <p class="menu-item-desc">Sweet and crisp potato fingers stir-fried in dry honey-chilli glaze and sesame seeds.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Chinese 3 -->
+                <div class="menu-card" data-menu-category="chinese">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Veg / Paneer Noodles</h4>
+                            <span class="menu-item-price">₹100 / ₹120</span>
+                        </div>
+                        <p class="menu-item-desc">Hakka style stir-fried noodles cooked with shredded cabbage, onions, carrots, and soy seasoning.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Chinese 4 -->
+                <div class="menu-card" data-menu-category="chinese">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Schezwan / Chilli Garlic Noodles</h4>
+                            <span class="menu-item-price">₹120 / ₹110</span>
+                        </div>
+                        <p class="menu-item-desc">Fiery noodles tossed in our hot garlic schezwan pepper oil paste. Super rich in heat.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                            <span class="menu-tag tag-spicy"><i class="fa-solid fa-pepper-hot"></i> FIERY</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Chinese 5 -->
+                <div class="menu-card" data-menu-category="chinese">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Veg / Paneer Fried Rice</h4>
+                            <span class="menu-item-price">₹110 / ₹130</span>
+                        </div>
+                        <p class="menu-item-desc">Steamed basmati rice wok-tossed with chopped veggies, garlic oil, and custom dry condiments.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Chinese 6 -->
+                <div class="menu-card" data-menu-category="chinese">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Veg / Cheese Manchurian</h4>
+                            <span class="menu-item-price">₹120 / ₹140</span>
+                        </div>
+                        <p class="menu-item-desc">Finely minced veggie balls deep-fried and served in a rich hot and sour dark soya gravy.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- ====== CATEGORY: INDIAN ====== -->
+                <!-- Item: Indian Veg 1 -->
+                <div class="menu-card" data-menu-category="indian">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Kadhai Paneer</h4>
+                            <span class="menu-item-price">₹320</span>
+                        </div>
+                        <p class="menu-item-desc">Paneer cubes tossed with whole coriander seeds and dried red chillies in a rich kadhai masala gravy.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Indian Veg 2 -->
+                <div class="menu-card" data-menu-category="indian">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Paneer Lababdar / Butter Masala</h4>
+                            <span class="menu-item-price">₹340 / ₹320</span>
+                        </div>
+                        <p class="menu-item-desc">Creamy, rich tomato-onion-cashew gravy with melt-in-mouth cottage cheese and butter.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-bestseller"><i class="fa-solid fa-heart"></i> POPULAR</span>
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Indian Non Veg 1 -->
+                <div class="menu-card" data-menu-category="indian">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Butter Chicken (Half / Full)</h4>
+                            <span class="menu-item-price">₹395 / ₹720</span>
+                        </div>
+                        <p class="menu-item-desc">Classic tandoori-grilled chicken pieces simmered in sweet, velvety smooth butter-cashew gravy.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-bestseller"><i class="fa-solid fa-crown"></i> HOUSE SPECIAL</span>
+                            <span class="menu-tag tag-nonveg">NON-VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Indian Non Veg 2 -->
+                <div class="menu-card" data-menu-category="indian">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Chicken Changazi / Korma (Half / Full)</h4>
+                            <span class="menu-item-price">₹395 / ₹720</span>
+                        </div>
+                        <p class="menu-item-desc">Rich Mughlai aromatic curries made from fried onions, yoghurt, roasted nuts, and authentic whole spices.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-nonveg">NON-VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Indian Daal -->
+                <div class="menu-card" data-menu-category="indian">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Dal Makhani / Dal Tadka</h4>
+                            <span class="menu-item-price">₹250 / ₹220</span>
+                        </div>
+                        <p class="menu-item-desc">Slow-cooked black lentils in double butter cream OR yellow lentils tempered with cumin and garlic ghee.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Indian Bread -->
+                <div class="menu-card" data-menu-category="indian">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Tandoori Roti / Butter Naan</h4>
+                            <span class="menu-item-price">₹15 / ₹45</span>
+                        </div>
+                        <p class="menu-item-desc">Freshly baked Indian breads in our traditional clay tandoor oven, brushed with butter.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- ====== CATEGORY: SNACKS ====== -->
+                <!-- Item: Snack 1 -->
+                <div class="menu-card" data-menu-category="snacks">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Deep Fried Spicy Fingers</h4>
+                            <span class="menu-item-price">₹120</span>
+                        </div>
+                        <p class="menu-item-desc">Crunchy flour-breaded spice sticks fried to crisp perfection. Served with tandoori mayo dip.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Snack 2 -->
+                <div class="menu-card" data-menu-category="snacks">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Kurkure Finger Fries</h4>
+                            <span class="menu-item-price">₹120</span>
+                        </div>
+                        <p class="menu-item-desc">Potatoes dusted in spicy cornmeal breading and crispy fried. Authentic snack choice.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Snack 3 -->
+                <div class="menu-card" data-menu-category="snacks">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Gravity Special Pizza</h4>
+                            <span class="menu-item-price">₹299</span>
+                        </div>
+                        <p class="menu-item-desc">Custom hand-tossed base loaded with extra cheese, gold corn, paneer cubes, jalapeños, and bell peppers.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-bestseller"><i class="fa-solid fa-fire"></i> LEGENDARY</span>
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Snack 4 -->
+                <div class="menu-card" data-menu-category="snacks">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Specialty White Sauce Pasta</h4>
+                            <span class="menu-item-price">₹189</span>
+                        </div>
+                        <p class="menu-item-desc">Rich Penne pasta tossed in premium cheese-cream sauce, fresh garlic, Italian herbs, and green olives.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-bestseller"><i class="fa-solid fa-star"></i> MOST LOVED</span>
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- ====== CATEGORY: DRINKS ====== -->
+                <!-- Item: Drink 1 -->
+                <div class="menu-card" data-menu-category="drinks">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Premium Cold Coffee</h4>
+                            <span class="menu-item-price">₹140</span>
+                        </div>
+                        <p class="menu-item-desc">Premium dark espresso blended with chilled creamy milk, sugar syrup, and served with a cocoa dusting.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-bestseller"><i class="fa-solid fa-heart"></i> MUST HAVE</span>
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Drink 2 -->
+                <div class="menu-card" data-menu-category="drinks">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Hazelnut / Irish Cold Coffee</h4>
+                            <span class="menu-item-price">₹169</span>
+                        </div>
+                        <p class="menu-item-desc">Our classic cold coffee infused with rich aromatic hazelnut extracts or Irish syrup blends.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Drink 3 -->
+                <div class="menu-card" data-menu-category="drinks">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Virgin Lime Mojito</h4>
+                            <span class="menu-item-price">₹130</span>
+                        </div>
+                        <p class="menu-item-desc">Refreshing ice-crushed fizzy soda infused with fresh muddled mint leaves, lime juice, and sweet syrup.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item: Drink 4 -->
+                <div class="menu-card" data-menu-category="drinks">
+                    <div class="menu-card-body">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-title">Blue Lagoon / Green Apple Soda</h4>
+                            <span class="menu-item-price">₹130</span>
+                        </div>
+                        <p class="menu-item-desc">Aesthetic curacao-infused carbonated refreshers served chilled. Excellent companion for long games.</p>
+                        <div class="menu-item-tags">
+                            <span class="menu-tag tag-veg">VEG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Custom Callout -->
+            <div class="menu-delivery-callout glass-panel">
+                <div class="callout-icon">
+                    <i class="fa-solid fa-truck-motorcycle"></i>
+                </div>
+                <div class="callout-content">
+                    <h4>FREE HOME DELIVERY IN ALIGARH</h4>
+                    <p>Get your favorite food and drinks delivered hot to your doorstep. Daily 12:00 PM to 11:00 PM.</p>
+                </div>
+                <div class="callout-cta">
+                    <a href="tel:+919634549428" class="btn btn-secondary"><i class="fa-solid fa-phone"></i> Call 9634 549428</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers Section -->
+    <section class="bestsellers" id="bestsellers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tagline">CROWD FAVORITES</span>
+                <h2 class="section-title">MOST LOVED CRUNCHES</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="bestseller-grid">
+                <!-- item 1 -->
+                <div class="bestseller-card glass-panel">
+                    <div class="bestseller-badge">#1 SELLER</div>
+                    <div class="bestseller-img-placeholder" style="background-image: linear-gradient(135deg, #a855f7, #06060a);">
+                        <i class="fa-solid fa-pizza-slice best-icon"></i>
+                    </div>
+                    <div class="bestseller-body">
+                        <h3>Gravity Special Pizza</h3>
+                        <p>Loaded with paneer, olives, gold sweetcorn, and our special signature spice herbs.</p>
+                        <div class="bestseller-price">₹299</div>
+                    </div>
+                </div>
+
+                <!-- item 2 -->
+                <div class="bestseller-card glass-panel">
+                    <div class="bestseller-badge">LEGENDARY</div>
+                    <div class="bestseller-img-placeholder" style="background-image: linear-gradient(135deg, #00e5ff, #06060a);">
+                        <i class="fa-solid fa-mug-hot best-icon"></i>
+                    </div>
+                    <div class="bestseller-body">
+                        <h3>Creamy Cold Coffee</h3>
+                        <p>Perfect blend of espresso and sweet rich vanilla ice cream top-up.</p>
+                        <div class="bestseller-price">₹140</div>
+                    </div>
+                </div>
+
+                <!-- item 3 -->
+                <div class="bestseller-card glass-panel">
+                    <div class="bestseller-badge">MUST TRY</div>
+                    <div class="bestseller-img-placeholder" style="background-image: linear-gradient(135deg, #cbb081, #06060a);">
+                        <i class="fa-solid fa-bowl-food best-icon"></i>
+                    </div>
+                    <div class="bestseller-body">
+                        <h3>Garlic White Sauce Pasta</h3>
+                        <p>Authentic Italian penne pasta tossed in melted butter cream and green herbs.</p>
+                        <div class="bestseller-price">₹189</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Booking Section -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <div class="booking-grid">
+                <div class="booking-info-panel">
+                    <span class="section-tagline">LOCK IN YOUR STATION</span>
+                    <h2 class="booking-title">LIVE STATION BOOKING</h2>
+                    <div class="section-divider align-left"></div>
+                    <p class="booking-text">
+                        Reserve your setup and avoid waiting times. Choose from our standard performance PC zone, premium consoles, snooker decks, or book a VIP gaming lounge room for private tournaments with your team.
+                    </p>
+                    
+                    <div class="pricing-index">
+                        <h4>Gravity Arena Rates</h4>
+                        <div class="index-row">
+                            <span><i class="fa-solid fa-desktop text-cyan"></i> High-End RTX PC Zone</span>
+                            <span class="rate-val">₹80 / hr</span>
+                        </div>
+                        <div class="index-row">
+                            <span><i class="fa-solid fa-gamepad text-purple"></i> PS5 Lounge Console</span>
+                            <span class="rate-val">₹100 / hr</span>
+                        </div>
+                        <div class="index-row">
+                            <span><i class="fa-solid fa-circle text-gold"></i> Premium English Pool Table</span>
+                            <span class="rate-val">₹150 / hr</span>
+                        </div>
+                        <div class="index-row">
+                            <span><i class="fa-solid fa-users text-cyan"></i> VIP Private Cabin (PC + Console)</span>
+                            <span class="rate-val">₹250 / hr</span>
+                        </div>
+                    </div>
+
+                    <div class="booking-warning-callout">
+                        <i class="fa-solid fa-circle-info"></i>
+                        <span>Reservations are held for 15 minutes past the scheduled time. Booking is confirmed instantly over WhatsApp.</span>
+                    </div>
+                </div>
+
+                <div class="booking-form-panel glass-panel glow-border-cyan">
+                    <h3 class="form-title">Enter Reservation Details</h3>
+                    <form id="reservation-form">
+                        
+                        <div class="form-group">
+                            <label for="platform"><i class="fa-solid fa-layer-group"></i> Select Station / Platform</label>
+                            <select id="platform" name="platform" required>
+                                <option value="rtx_pc" data-rate="80">RTX Pro PC Gaming Setup (₹80/hr)</option>
+                                <option value="ps5" data-rate="100">PlayStation 5 Console Setup (₹100/hr)</option>
+                                <option value="pool_table" data-rate="150">Premium 8-Ball Pool Table (₹150/hr)</option>
+                                <option value="vip_room" data-rate="250">VIP Gaming Cabin (RTX PC + PS5) (₹250/hr)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date"><i class="fa-solid fa-calendar-days"></i> Booking Date</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time"><i class="fa-solid fa-clock"></i> Start Time</label>
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="duration"><i class="fa-solid fa-hourglass-half"></i> Duration (Hours)</label>
+                                <select id="duration" name="duration" required>
+                                    <option value="1">1 Hour</option>
+                                    <option value="2" selected>2 Hours</option>
+                                    <option value="3">3 Hours</option>
+                                    <option value="4">4 Hours</option>
+                                    <option value="5">5+ Hours (VIP Rate)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="gamers"><i class="fa-solid fa-users"></i> Number of Players</label>
+                                <input type="number" id="gamers" name="gamers" min="1" max="10" value="2" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="client_name"><i class="fa-solid fa-user"></i> Full Name</label>
+                            <input type="text" id="client_name" name="client_name" placeholder="Enter your name" required>
+                        </div>
+
+                        <!-- Cost Estimator Panel -->
+                        <div class="cost-estimator glass-panel">
+                            <div class="estimator-row">
+                                <span>Estimated Arena Fee:</span>
+                                <span class="estimated-price" id="estimated-price">₹160</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block btn-glow-rgb">
+                            <span>Reserve via WhatsApp</span>
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leaderboard Section -->
+    <section class="leaderboard" id="leaderboard">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tagline">GRAVITY CHAMPIONS</span>
+                <h2 class="section-title">THE ARENA LEADERBOARD</h2>
+                <div class="section-divider"></div>
+                <p class="section-desc">Honoring the top gamers who dominated the boards at Gravity Cafe Aligarh this month. Submit your score to claim your rank.</p>
+            </div>
+
+            <div class="leaderboard-container glass-panel">
+                <div class="leaderboard-header">
+                    <div class="lb-col lb-rank">Rank</div>
+                    <div class="lb-col lb-player">Gamer Tag</div>
+                    <div class="lb-col lb-game">Title</div>
+                    <div class="lb-col lb-score">Score / Record</div>
+                    <div class="lb-col lb-badge">Status</div>
+                </div>
+
+                <div class="leaderboard-body">
+                    <!-- Rank 1 -->
+                    <div class="leaderboard-row row-first">
+                        <div class="lb-col lb-rank">
+                            <span class="rank-circle"><i class="fa-solid fa-trophy text-gold"></i> 1</span>
+                        </div>
+                        <div class="lb-col lb-player">
+                            <div class="player-info">
+                                <span class="player-tag">Xenon_Striker</span>
+                            </div>
+                        </div>
+                        <div class="lb-col lb-game">Valorant (Radiant)</div>
+                        <div class="lb-col lb-score">324 Kills (Weekly)</div>
+                        <div class="lb-col lb-badge"><span class="badge badge-champion">CHAMPION</span></div>
+                    </div>
+
+                    <!-- Rank 2 -->
+                    <div class="leaderboard-row">
+                        <div class="lb-col lb-rank">
+                            <span class="rank-circle"><i class="fa-solid fa-trophy text-silver"></i> 2</span>
+                        </div>
+                        <div class="lb-col lb-player">
+                            <div class="player-info">
+                                <span class="player-tag">Viper_Queen</span>
+                            </div>
+                        </div>
+                        <div class="lb-col lb-game">Counter Strike 2</div>
+                        <div class="lb-col lb-score">1.62 K/D Ratio</div>
+                        <div class="lb-col lb-badge"><span class="badge badge-contender">CONTENDER</span></div>
+                    </div>
+
+                    <!-- Rank 3 -->
+                    <div class="leaderboard-row">
+                        <div class="lb-col lb-rank">
+                            <span class="rank-circle"><i class="fa-solid fa-trophy text-bronze"></i> 3</span>
+                        </div>
+                        <div class="lb-col lb-player">
+                            <div class="player-info">
+                                <span class="player-tag">SnookerPro_AM</span>
+                            </div>
+                        </div>
+                        <div class="lb-col lb-game">8-Ball Billiards</div>
+                        <div class="lb-col lb-score">14 Win Streak</div>
+                        <div class="lb-col lb-badge"><span class="badge badge-contender">CONTENDER</span></div>
+                    </div>
+
+                    <!-- Rank 4 -->
+                    <div class="leaderboard-row">
+                        <div class="lb-col lb-rank">
+                            <span class="rank-circle">4</span>
+                        </div>
+                        <div class="lb-col lb-player">
+                            <div class="player-info">
+                                <span class="player-tag">FifaKing_Alig</span>
+                            </div>
+                        </div>
+                        <div class="lb-col lb-game">EA FC 24 (PS5)</div>
+                        <div class="lb-col lb-score">124-12 W/L Record</div>
+                        <div class="lb-col lb-badge"><span class="badge badge-active">ACTIVE</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="events" id="events">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tagline">COMMUNITY HUBS</span>
+                <h2 class="section-title">UPCOMING TOURNAMENTS & NIGHTS</h2>
+                <div class="section-divider"></div>
+                <p class="section-desc">Join Aligarh's most energetic esports hub. Compete in tournaments, chill during watch parties, or book for birthdays.</p>
+            </div>
+
+            <div class="events-grid">
+                <!-- Event 1: Valorant -->
+                <div class="event-card glass-panel glow-border-cyan">
+                    <div class="event-img-placeholder" style="background-image: linear-gradient(135deg, #111, #ff4655);">
+                        <div class="event-date">
+                            <span class="date-num">25</span>
+                            <span class="date-month">JUNE</span>
+                        </div>
+                    </div>
+                    <div class="event-body">
+                        <span class="event-category text-cyan">ESPORTS TOURNAMENT</span>
+                        <h4 class="event-title">Gravity Valorant Arena Cup</h4>
+                        <p class="event-desc">Assemble your 5v5 rosters and compete for a massive cash prize pool and free gaming setups.</p>
+                        <div class="event-meta">
+                            <span><i class="fa-solid fa-clock"></i> 12:00 PM Onwards</span>
+                            <span><i class="fa-solid fa-wallet"></i> Entry: ₹500/Team</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 2: Snooker -->
+                <div class="event-card glass-panel glow-border-purple">
+                    <div class="event-img-placeholder" style="background-image: linear-gradient(135deg, #111, #bd59ff);">
+                        <div class="event-date">
+                            <span class="date-num">02</span>
+                            <span class="date-month">JULY</span>
+                        </div>
+                    </div>
+                    <div class="event-body">
+                        <span class="event-category text-purple">SNOOKER CHALLENGE</span>
+                        <h4 class="event-title">8-Ball Billiards Weekly Open</h4>
+                        <p class="event-desc">Individual knock-out snooker series. Winner takes the Title belt and food coupons.</p>
+                        <div class="event-meta">
+                            <span><i class="fa-solid fa-clock"></i> 4:00 PM Onwards</span>
+                            <span><i class="fa-solid fa-wallet"></i> Entry: ₹150/Head</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 3: Birthday Party -->
+                <div class="event-card glass-panel glow-border-gold">
+                    <div class="event-img-placeholder" style="background-image: linear-gradient(135deg, #111, #cbb081);">
+                        <div class="event-date">
+                            <span class="date-num">DAILY</span>
+                            <span class="date-month">BOOK</span>
+                        </div>
+                    </div>
+                    <div class="event-body">
+                        <span class="event-category text-gold">COMMUNITY CELEBRATION</span>
+                        <h4 class="event-title">Gaming Birthday & Watch Parties</h4>
+                        <p class="event-desc">Rent our lounge for custom birthday parties, live IPL/EPL match screenings with premium sound system.</p>
+                        <div class="event-meta">
+                            <span><i class="fa-solid fa-clock"></i> Customizable Hours</span>
+                            <span><i class="fa-solid fa-wallet"></i> Catering Custom Options</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Stats Section -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <!-- Stat Item 1 -->
+                <div class="stat-item">
+                    <div class="stat-icon-wrapper cyan-glow-bg">
+                        <i class="fa-solid fa-star text-cyan"></i>
+                    </div>
+                    <h3 class="stat-number" data-target="1200">0</h3>
+                    <p class="stat-label">Google & Social Reviews</p>
+                </div>
+
+                <!-- Stat Item 2 -->
+                <div class="stat-item">
+                    <div class="stat-icon-wrapper purple-glow-bg">
+                        <i class="fa-solid fa-users text-purple"></i>
+                    </div>
+                    <h3 class="stat-number" data-target="25000">0</h3>
+                    <p class="stat-label">Happy Squad Visitors</p>
+                </div>
+
+                <!-- Stat Item 3 -->
+                <div class="stat-item">
+                    <div class="stat-icon-wrapper gold-glow-bg">
+                        <i class="fa-solid fa-gamepad text-gold"></i>
+                    </div>
+                    <h3 class="stat-number" data-target="8500">0</h3>
+                    <p class="stat-label">Gaming Hours Logged</p>
+                </div>
+
+                <!-- Stat Item 4 -->
+                <div class="stat-item">
+                    <div class="stat-icon-wrapper cyan-glow-bg">
+                        <i class="fa-solid fa-circle text-cyan"></i>
+                    </div>
+                    <div class="stat-num-wrapper">
+                        <h3 class="stat-number" data-target="24">0</h3>
+                    </div>
+                    <p class="stat-label">Active Station Slots</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section class="photo-gallery" id="photo-gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tagline">GRAVITY MEMORIES</span>
+                <h2 class="section-title">THE AESTHETIC CORNER</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="assets/gaming_bg.png" alt="Aesthetic RGB PC Gaming Rig Setup">
+                    <div class="gallery-overlay">
+                        <span>#PCZone #NvidiaGeForce</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/pool_bg.png" alt="Championship Snooker Table Close-up">
+                    <div class="gallery-overlay">
+                        <span>#PoolLounge #BilliardsClub</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/cafe_bg.png" alt="Espresso coffee and gourmet burger combo plate">
+                    <div class="gallery-overlay">
+                        <span>#ArtisanalCoffee #FoodFuel</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/hero_bg.png" alt="Gravity Lounge Cafe Crowd Interaction">
+                    <div class="gallery-overlay">
+                        <span>#GamingCafeAligarh #Community</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tagline">FEEDBACK</span>
+                <h2 class="section-title">WHAT THE ARENA SAYS</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <!-- Reviews Slider Container -->
+            <div class="reviews-slider-container">
+                <div class="reviews-wrapper" id="reviews-wrapper">
+                    <!-- Review 1 -->
+                    <div class="review-slide active">
+                        <div class="review-card glass-panel">
+                            <div class="review-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="review-content">
+                                "The absolute best gaming cafe in Aligarh! Extremely high-end PC specs. Valorant runs butter smooth at 240+ fps. Also, their cold coffee and burgers are actually delicious, not like other cafes where food is secondary. Definitely recommended."
+                            </p>
+                            <div class="review-author">
+                                <div class="author-avatar"><i class="fa-solid fa-user-ninja"></i></div>
+                                <div>
+                                    <h5>Aman Sharma</h5>
+                                    <span class="author-title">Competitive Gamer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="review-slide">
+                        <div class="review-card glass-panel">
+                            <div class="review-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="review-content">
+                                "We go there every Sunday for pool and Chinese food combos. The snooker tables are brand new and the cue sticks are very well balanced. The dark aesthetic and the chill neon vibes make it the coolest spot in Aligarh to hang out."
+                            </p>
+                            <div class="review-author">
+                                <div class="author-avatar"><i class="fa-solid fa-user-astronaut"></i></div>
+                                <div>
+                                    <h5>Faisal Khan</h5>
+                                    <span class="author-title">Pool Enthusiast</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="review-slide">
+                        <div class="review-card glass-panel">
+                            <div class="review-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <p class="review-content">
+                                "Tandoori starters and Dal Makhani are incredibly good. They also have an esports leaderboard which is really fun. PS5 section has massive 4K TVs which are awesome for FIFA battles. Highly recommend scheduling in advance over WhatsApp."
+                            </p>
+                            <div class="review-author">
+                                <div class="author-avatar"><i class="fa-solid fa-user-shield"></i></div>
+                                <div>
+                                    <h5>Rahul Verma</h5>
+                                    <span class="author-title">Regular Customer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn" id="prev-review-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn" id="next-review-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed Section -->
+    <section class="instagram-feed" id="instagram-feed">
+        <div class="container">
+            <div class="insta-box glass-panel">
+                <i class="fa-brands fa-instagram insta-icon"></i>
+                <h3>SHARE YOUR VIBES WITH US</h3>
+                <p>Follow our socials and tag us at @GravityGamingCafe to get featured on the board and win free gaming hours!</p>
+                <a href="https://www.instagram.com/" target="_blank" class="btn btn-secondary"><i class="fa-brands fa-instagram"></i> Follow @GravityGamingCafe</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <div class="contact-info">
+                    <span class="section-tagline">VISIT THE CAFE</span>
+                    <h2 class="contact-title">GRAVITY HQ</h2>
+                    <div class="section-divider align-left"></div>
+                    
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <i class="fa-solid fa-location-dot contact-icon text-gold"></i>
+                            <div>
+                                <h5>Location</h5>
+                                <p>F.M Tower, Anupshahr Road, Aligarh, UP - 202001</p>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <i class="fa-solid fa-clock contact-icon text-cyan"></i>
+                            <div>
+                                <h5>Opening Hours</h5>
+                                <p>Open Daily: 12:00 PM - 11:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <i class="fa-solid fa-phone contact-icon text-purple"></i>
+                            <div>
+                                <h5>Call Us Directly</h5>
+                                <p><a href="tel:+919634549428" class="contact-link">+91 9634 549428</a></p>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <i class="fa-brands fa-whatsapp contact-icon text-cyan"></i>
+                            <div>
+                                <h5>WhatsApp Reservation</h5>
+                                <p><a href="https://wa.me/919634549428" class="contact-link">+91 9634 549428</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-action-row">
+                        <a href="tel:+919634549428" class="btn btn-secondary btn-glow"><i class="fa-solid fa-phone"></i> Call Now</a>
+                        <a href="https://wa.me/919634549428?text=Hi%20Gravity,%20I%20am%20outside%20and%20want%20to%20reserve%20a%20table%20or%20PC." target="_blank" class="btn btn-primary btn-glow-rgb"><i class="fa-brands fa-whatsapp"></i> Chat Now</a>
+                    </div>
+                </div>
+
+                <div class="contact-map glass-panel glow-border-purple">
+                    <!-- Custom dark-themed styled Google Map iframe -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3525.7925027586546!2d78.0832367761066!3d27.908326276066224!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3974a4fa8a45cfcb%3A0xe54e2fe7fdf41a9e!2sAnupshahr%20Rd%2C%20Aligarh%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1717800000000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        class="dark-map">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Action Navigation and Help Buttons -->
+    <div class="floating-triggers">
+        <a href="tel:+919634549428" class="floating-btn call-float" aria-label="Call Gravity"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://wa.me/919634549428?text=Hi%20Gravity%20Gaming%20Cafe,%20I'd%20like%20to%20reserve%20a%20gaming%20station%20or%20pool%20table%20please." target="_blank" class="floating-btn wa-float" aria-label="WhatsApp Gravity"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo-brand">
+                        <img src="assets/logo.png" alt="Gravity Logo" class="footer-logo">
+                        <div class="brand-text">
+                            <span class="brand-title">GRAVITY</span>
+                            <span class="brand-subtitle">GAMING CAFE</span>
+                        </div>
+                    </div>
+                    <p class="footer-desc">Aligarh's flagship esports, gaming, pool lounge, and culinary hub. Reimagining what social youth hangouts feel like.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#experience">The Experience</a></li>
+                        <li><a href="#game-library">Game Vault</a></li>
+                        <li><a href="#pool-lounge">Pool & Snooker</a></li>
+                        <li><a href="#digital-menu">Digital Menu</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="#booking">Book Station</a></li>
+                        <li><a href="#leaderboard">Leaderboard</a></li>
+                        <li><a href="#events">Tournaments</a></li>
+                        <li><a href="#contact">Contact Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-legal">
+                    <h4>Our Vibe</h4>
+                    <p>“Good Food, Great Gaming, Premium Tables, Friendly Vibes.”</p>
+                    <div class="footer-social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gravity Gaming Cafe, Aligarh. All rights reserved. Crafted by an award-winning creative team.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
